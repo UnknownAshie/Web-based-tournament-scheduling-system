@@ -1,0 +1,14 @@
+internal sealed record ApiError(string Error);
+internal sealed record BootstrapRequest(string UserName, string Email, string Password);
+internal sealed record RegisterRequest(string UserName, string Email, string Password);
+internal sealed record LoginRequest(string Identity, string Password);
+internal sealed record UserUpdateRequest(string UserName, string Email, string? Password);
+internal sealed record GameRequest(string Name, string Sport, int MaxTeams, string Mode, string Session, string Location);
+internal sealed record TeamRequest(string Name, string Coach, string Email, string Color);
+internal sealed record PlayerRequest(string Name, int Number);
+internal sealed record MatchRequest(int HomeTeamId, int AwayTeamId, string Date, string Time, string Venue, string Status, int? HomeScore, int? AwayScore);
+internal sealed record PlayerDto(int Id, string Name, int Number);
+internal sealed record TeamDto(int Id, int GameId, string Name, string Coach, string Email, string Color, List<PlayerDto> Players);
+internal sealed record GameDto(int Id, string Name, string Sport, int MaxTeams, string Mode, string CreatedAt, string Session, string Location, bool CanManage);
+internal sealed record MatchDto(int Id, int GameId, int HomeTeamId, string HomeTeamName, string HomeColor, int AwayTeamId, string AwayTeamName, string AwayColor, string Date, string Time, string Venue, string Status, int? HomeScore, int? AwayScore);
+internal sealed record StandingDto(int Position, int TeamId, string TeamName, int Played, int Won, int Drawn, int Lost, int GoalsFor, int GoalsAgainst, int GoalDifference, int Points);

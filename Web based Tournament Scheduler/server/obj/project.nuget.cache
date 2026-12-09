@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "LjMQjqr1AJs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Ashwin\\Projects\\Websites.project\\Web based Tournament Scheduler\\server\\TournamentScheduler.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ashwin\\.nuget\\packages\\microsoft.data.sqlite\\8.0.21\\microsoft.data.sqlite.8.0.21.nupkg.sha512",
+    "C:\\Users\\Ashwin\\.nuget\\packages\\microsoft.data.sqlite.core\\8.0.21\\microsoft.data.sqlite.core.8.0.21.nupkg.sha512",
+    "C:\\Users\\Ashwin\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.6\\sqlitepclraw.bundle_e_sqlite3.2.1.6.nupkg.sha512",
+    "C:\\Users\\Ashwin\\.nuget\\packages\\sqlitepclraw.core\\2.1.6\\sqlitepclraw.core.2.1.6.nupkg.sha512",
+    "C:\\Users\\Ashwin\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.6\\sqlitepclraw.lib.e_sqlite3.2.1.6.nupkg.sha512",
+    "C:\\Users\\Ashwin\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.6\\sqlitepclraw.provider.e_sqlite3.2.1.6.nupkg.sha512",
+    "C:\\Users\\Ashwin\\.nuget\\packages\\system.memory\\4.5.3\\system.memory.4.5.3.nupkg.sha512"
+  ],
+  "logs": []
+}
